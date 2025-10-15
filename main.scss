@@ -1,0 +1,131 @@
+body {
+    font-family: 'Montserrat' , sans-serif;
+    overflow: hidden;
+}
+
+//* menu*//
+#menu li > a{
+    font-size: 10px;
+    font-weight: bold;
+    color: #3f3f3f;
+}
+#menu form > button {
+font-size: 18px;
+font-weight: bold;
+}
+.carousel-item {
+    max-height: 400px;
+    object-fit: cover;
+}
+
+//*MEDIA QUERIES PANTALLA SM*//
+@media (max-width:760px){
+    #intro {
+        width: 90% !important;
+    }
+}
+
+    //*pantallas muy pequeñas*//
+@media (max-width: 576px) {
+.icono-wrap{
+    flex-wrap: wrap;
+    justify-content: center !important;
+     }
+    }
+
+     //*MEDI QUERIES PANTALLA SM*//
+     @media (max-width:768px){
+        #intro, #equipo {
+            width: 90% !important; 
+        }
+        #equipo p{
+            display: none;
+        }
+        .servicio-fila{
+            width: 100% !important;
+            text-align: center;
+
+     }
+     //*seccion mapa*//
+     .mapa {
+        background: url(./imagenes/mapa_copton.jpeg) no-repeat center center;
+        background-size: contain;
+        width: 400%;
+        height: 500px;
+     }
+     #local{
+        background: #3f3f3f;
+        padding-bottom: 300px;
+        display: flex;
+        justify-content: center
+     }
+     .wrapper{
+        width: 70%;
+        margin-left: 0px;
+        padding-top:10px;  
+     }
+    }
+
+     //*pantalla media ancha*//
+     @media(max-width:1200px){
+        #local{
+            flex-wrap:wrap;
+            padding-top: 30px; 
+        }
+        .wrapper{
+            width: 70%;
+            margin: auto;
+            padding-top: 50px; 
+        }
+     }
+
+     //*seccion equipo mosquera*//
+     #numeros-local div{
+        padding: 0 20px 0 0;
+        height: 48px;
+     }
+     #numeros-local div:not(:last-child){
+
+        border-right: 2px solid #3f3f3f; 
+     }
+
+     #numero-local div:not(:first-child){
+        padding-left: 20px;
+     }
+     #numero-local p{
+        margin:0;
+     }
+
+     //*contacttos formularios*//
+     #contenedor-formularios{
+        position: absolute;
+        top: 30%;
+        left:50%;
+        transform: translate(-50%, -50%);
+        background: #fbfafa;
+        border-radius: 5px;
+        max-width: 500px; 
+     }
+
+     #titulo-formulario {
+        color: #3f3f3f;
+     }
+
+
+     footer {
+        background: #1b2a4e;
+        min-height: 100px;
+     }
+
+     #footer p {
+        color: #f3f3f3;
+        text-align: center;
+     }
+      #iconos i{
+        font-size: 26px;
+        padding: 0px;
+        color: #f3f3f3
+      }
+     
+
+@import "./node_modules/bootstrap/scss/bootstrap.scss";
